@@ -127,14 +127,16 @@ section{padding:clamp(48px,7vw,84px) 0}
 @media (max-width:560px){.avis-lien{margin-left:0}}
 /* ─────────── raccourcis tout en haut ─────────── */
 .raccourcis{background:var(--surface);padding:14px 0 6px}
-.raccourcis .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.raccourcis .wrap{display:flex;flex-wrap:wrap;gap:12px}
+.raccourcis .imprimer-lien{flex:1 1 0}
+.raccourcis .imprimer-lien[hidden]{display:none}
 .raccourcis .imprimer-lien{margin:0;justify-content:center;text-align:center;font-size:1.08rem;font-weight:700;padding:.95rem 1rem;border-radius:18px;border-width:0;box-shadow:0 2px 0 rgba(0,0,0,.08),0 8px 20px rgba(74,48,96,.14);transform:none;line-height:1.25}
 .raccourcis .imprimer-lien:hover{transform:translateY(-2px)}
-.raccourcis .r-imprimer{background:#2F7D4F;color:#fff}
-.raccourcis .r-livres{background:var(--purple-ink);color:#fff}
-.raccourcis .r-avis{background:#FFE36E;color:#3D3560}
-.raccourcis .r-cadeau{background:#D6303C;color:#fff}
-@media (max-width:760px){.raccourcis .wrap{grid-template-columns:1fr 1fr;gap:10px}.raccourcis .imprimer-lien{font-size:.98rem;padding:.85rem .6rem}}
+.raccourcis .r-imprimer{background:#9B59B6;color:#fff}
+.raccourcis .r-livres{background:#7B3E96;color:#fff}
+.raccourcis .r-avis{background:#F9A825;color:#4A3060}
+.raccourcis .r-cadeau{background:#E05FA0;color:#fff}
+@media (max-width:760px){.raccourcis .wrap{gap:10px}.raccourcis .imprimer-lien{flex:1 1 calc(50% - 5px)}.raccourcis .imprimer-lien{font-size:.98rem;padding:.85rem .6rem}}
 /* ─────────── avis des parents : post-it et polaroid ─────────── */
 .liege{--liege:#FBF3E6;--point:#EAD9BF;--rose:#C2577F;--vertp:#4F9A40;background-color:var(--liege);background-image:radial-gradient(var(--point) 1.5px,transparent 1.6px);background-size:26px 26px}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .liege{--liege:#1E1A24;--point:#2F2838;--rose:#E58AB5;--vertp:#8FD07E}}
