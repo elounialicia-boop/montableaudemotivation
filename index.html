@@ -125,6 +125,16 @@ section{padding:clamp(48px,7vw,84px) 0}
 .avis-lien{background:#FFF3A8;color:#3D3560;border-color:#E9C94A;transform:rotate(-1.5deg)}
 .avis-lien:hover{transform:rotate(0) translateY(-2px)}
 @media (max-width:560px){.avis-lien{margin-left:0}}
+/* ─────────── raccourcis tout en haut ─────────── */
+.raccourcis{background:var(--surface);padding:14px 0 6px}
+.raccourcis .wrap{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}
+.raccourcis .imprimer-lien{margin:0;justify-content:center;text-align:center;font-size:1.08rem;font-weight:700;padding:.95rem 1rem;border-radius:18px;border-width:0;box-shadow:0 2px 0 rgba(0,0,0,.08),0 8px 20px rgba(74,48,96,.14);transform:none;line-height:1.25}
+.raccourcis .imprimer-lien:hover{transform:translateY(-2px)}
+.raccourcis .r-imprimer{background:#2F7D4F;color:#fff}
+.raccourcis .r-livres{background:var(--purple-ink);color:#fff}
+.raccourcis .r-avis{background:#FFE36E;color:#3D3560}
+.raccourcis .r-cadeau{background:#D6303C;color:#fff}
+@media (max-width:760px){.raccourcis .wrap{grid-template-columns:1fr 1fr;gap:10px}.raccourcis .imprimer-lien{font-size:.98rem;padding:.85rem .6rem}}
 /* ─────────── avis des parents : post-it et polaroid ─────────── */
 .liege{--liege:#FBF3E6;--point:#EAD9BF;--rose:#C2577F;--vertp:#4F9A40;background-color:var(--liege);background-image:radial-gradient(var(--point) 1.5px,transparent 1.6px);background-size:26px 26px}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .liege{--liege:#1E1A24;--point:#2F2838;--rose:#E58AB5;--vertp:#8FD07E}}
@@ -309,6 +319,17 @@ a.livre-bouton:hover{transform:translateY(-2px)}
   </label>
 </div>
 
+
+<!-- ══════════ RACCOURCIS (tout en haut) ══════════ -->
+<nav class="raccourcis" aria-label="Raccourcis">
+  <div class="wrap">
+    <a class="imprimer-lien r-imprimer" href="imprimer/" data-t="105">🖨️ Tableaux gratuits à imprimer</a>
+    <a class="imprimer-lien livre-lien r-livres" href="#livres" data-t="106" data-goatcounter-click="bouton-livres-de-moty">📖 Les livres de Moty</a>
+    <a class="imprimer-lien avis-lien r-avis" href="#avis" data-goatcounter-click="bouton-avis-parents">📝 Avis des parents</a>
+    <a class="imprimer-lien cadeau-lien r-cadeau" href="bon-cadeau/" data-goatcounter-click="bouton-bon-cadeau">🎁 Bon cadeau de Noël</a>
+  </div>
+</nav>
+
 <!-- ══════════ ENTÊTE ══════════ -->
 <header class="hero">
   <div class="wrap">
@@ -335,10 +356,6 @@ a.livre-bouton:hover{transform:translateY(-2px)}
         <span>Google&nbsp;Play<small data-t="4">Android</small></span>
       </a>
     </div>
-    <a class="imprimer-lien" href="imprimer/" data-t="105">🖨️ Tableaux gratuits à imprimer</a>
-    <a class="imprimer-lien livre-lien" href="#livres" data-t="106" data-goatcounter-click="bouton-livres-de-moty">📖 Les livres de Moty</a>
-    <a class="imprimer-lien avis-lien" href="#avis" data-goatcounter-click="bouton-avis-parents">📝 Avis des parents</a>
-    <a class="imprimer-lien livre-lien" href="bon-cadeau/" data-goatcounter-click="bouton-bon-cadeau">🎁 Bon cadeau de Noël</a>
   </div>
 </header>
 
@@ -732,6 +749,8 @@ a.livre-bouton:hover{transform:translateY(-2px)}
     }
     var imp = document.querySelector('a.imprimer-lien:not(.livre-lien)');
     if (imp) imp.href = (code === 'fr') ? 'imprimer/' : 'printables/';
+    var cad = document.querySelector('a.cadeau-lien');
+    if (cad) { cad.href = (code === 'fr') ? 'bon-cadeau/' : 'gift-voucher/'; cad.textContent = (code === 'fr') ? '🎁 Bon cadeau de Noël' : '🎁 Christmas gift voucher'; }
     if (select.value !== code) select.value = code;
     try { localStorage.setItem('tdm_langue', code); } catch (e) {}
   }
