@@ -1,6 +1,6 @@
 # Rendu du film Moty V5 sur le PC. Usage : python run_pc.py "C:\Users\alyss\Downloads"
 import os, sys, subprocess, urllib.request, shutil
-DL = sys.argv[1]
+DL = sys.argv[1] if len(sys.argv)>1 else os.path.join(os.path.expanduser("~"),"Downloads")
 HERE = os.path.dirname(os.path.abspath(__file__)); ROOT = os.path.dirname(HERE)
 os.chdir(HERE)
 os.makedirs('clips', exist_ok=True)
