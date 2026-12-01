@@ -23,7 +23,8 @@ env = dict(os.environ, PYTHONUTF8='1', IMG=ROOT+os.sep, SCR=os.path.join(ROOT,'e
 VX=os.path.join(DL,'Film Moty','voix')
 LINES={'moty0.mp3':"Chez toi aussi, tu répètes dix fois la même chose ? Regarde, j'ai la solution !",
        'moty7.mp3':"Et toi ? Ton café, encore chaud.",
-       'moty8.mp3':"Psst… tu veux essayer ? Sept jours gratuits !"}
+       'moty8b.mp3':"Psitt ! Tu veux essayer ? Sept jours gratuits !",
+       'moty6c.mp3':"Télécharge Mon tableau de motivation ! À très bientôt, on se voit sur l'application !"}
 if any(not os.path.exists(os.path.join(VX,f)) for f in LINES):
     subprocess.run([sys.executable,'-m','pip','install','-q','edge-tts'],check=True)
     import asyncio, edge_tts
@@ -31,11 +32,11 @@ if any(not os.path.exists(os.path.join(VX,f)) for f in LINES):
         if not os.path.exists(os.path.join(VX,f)):
             asyncio.run(edge_tts.Communicate(txt,'fr-FR-EloiseNeural',rate='+5%',pitch='+8Hz').save(os.path.join(VX,f)))
             print('voix creee',f)
-subprocess.run([sys.executable,'montage.py','cfg_v5.json','film_v7'],env=env,check=True)
+subprocess.run([sys.executable,'montage.py','cfg_v8.json','film_v8'],env=env,check=True)
 out=os.path.join(DL,'Film Moty'); os.makedirs(out,exist_ok=True)
-v=os.path.join(out,'Film Moty V7 - vertical 9x16.mp4'); shutil.copy('film_v7.mp4',v)
-h=os.path.join(out,'Film Moty V7 - horizontal 16x9.mp4')
-subprocess.run(['ffmpeg','-y','-v','error','-i','film_v7.mp4','-filter_complex',
+v=os.path.join(out,'Film Moty V8 - vertical 9x16.mp4'); shutil.copy('film_v8.mp4',v)
+h=os.path.join(out,'Film Moty V8 - horizontal 16x9.mp4')
+subprocess.run(['ffmpeg','-y','-v','error','-i','film_v8.mp4','-filter_complex',
  '[0:v]scale=1920:1080:force_original_aspect_ratio=increase,crop=1920:1080,gblur=sigma=30,eq=brightness=-0.08[bg];[0:v]scale=-2:1080[fg];[bg][fg]overlay=(W-w)/2:0',
  '-c:v','libx264','-crf','19','-preset','medium','-pix_fmt','yuv420p','-c:a','copy','-movflags','+faststart',h],check=True)
 print('OK', v, h)

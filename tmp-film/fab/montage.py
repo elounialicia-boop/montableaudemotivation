@@ -221,7 +221,8 @@ for si,s in enumerate(shots):
         t=i/FPS
         img=base
         if clipf is not None and not s.get('app'):
-            img=clipf[min(len(clipf)-1,int((cst+min(t,s.get('_ve',99))*cspeed)*cfps))]
+            ve_=s.get('_ve',99); tc=t if t<=ve_ else ve_+0.1*(1-math.exp(-(t-ve_)/0.06))   # glide to a stop, no hard freeze
+            img=clipf[min(len(clipf)-1,int((cst+tc*cspeed)*cfps))]
         if env is not None:
             a=0.0; k=int((t-s.get('voice_at',0.25))*FPS)
             if 0<=k<len(env): a=env[k]
@@ -242,6 +243,8 @@ for si,s in enumerate(shots):
         p=t/s['dur']; e=p*p*(3-2*p)
         z=s['z0']+(s['z1']-s['z0'])*e; cx=s['c0'][0]+(s['c1'][0]-s['c0'][0])*e; cy=s['c0'][1]+(s['c1'][1]-s['c0'][1])*e
         if s.get('punch') and t<0.5: z*=1+0.12*math.sin(t/0.5*math.pi/2)
+        if clipf is not None and not s.get('app') and t>s.get('_ve',99):   # gentle breathing once Moty stops talking
+            bt=t-s['_ve']; z*=1+0.012*math.sin(2*math.pi*0.45*bt)*min(1,bt/0.3); cy-=0.004*math.sin(2*math.pi*0.45*bt)*min(1,bt/0.3)
         fr=camera(src,z,cx,cy)
         if s.get('sharpen'): fr=cv2.addWeighted(fr,1.4,cv2.GaussianBlur(fr,(0,0),2),-0.4,0)
         if s.get('app'):
