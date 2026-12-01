@@ -126,17 +126,24 @@ section{padding:clamp(48px,7vw,84px) 0}
 .avis-lien:hover{transform:rotate(0) translateY(-2px)}
 @media (max-width:560px){.avis-lien{margin-left:0}}
 /* ─────────── raccourcis tout en haut ─────────── */
-.raccourcis{background:var(--surface);padding:14px 0 6px}
+.raccourcis{background:var(--surface);padding:14px 0 8px}
 .raccourcis .wrap{display:flex;flex-wrap:wrap;gap:12px}
-.raccourcis .imprimer-lien{flex:1 1 0}
+.raccourcis .imprimer-lien{flex:1 1 0;margin:0;display:flex;align-items:center;justify-content:flex-start;gap:.6rem;text-align:left;font-size:1.05rem;font-weight:700;padding:.55rem 1rem .55rem .6rem;border-radius:20px;line-height:1.2;transform:none;box-shadow:0 2px 0 rgba(0,0,0,.05),0 8px 20px rgba(74,48,96,.12)}
 .raccourcis .imprimer-lien[hidden]{display:none}
-.raccourcis .imprimer-lien{margin:0;justify-content:center;text-align:center;font-size:1.08rem;font-weight:700;padding:.95rem 1rem;border-radius:18px;border-width:0;box-shadow:0 2px 0 rgba(0,0,0,.08),0 8px 20px rgba(74,48,96,.14);transform:none;line-height:1.25}
 .raccourcis .imprimer-lien:hover{transform:translateY(-2px)}
-.raccourcis .r-imprimer{background:#9B59B6;color:#fff}
-.raccourcis .r-livres{background:#7B3E96;color:#fff}
-.raccourcis .r-avis{background:#F9A825;color:#4A3060}
-.raccourcis .r-cadeau{background:#E05FA0;color:#fff}
-@media (max-width:760px){.raccourcis .wrap{gap:10px}.raccourcis .imprimer-lien{flex:1 1 calc(50% - 5px)}.raccourcis .imprimer-lien{font-size:.98rem;padding:.85rem .6rem}}
+.raccourcis .imprimer-lien img{width:64px;height:64px;object-fit:contain;flex:none;filter:drop-shadow(0 3px 4px rgba(0,0,0,.15))}
+/* A : pastel doux */
+.style-a .imprimer-lien{border:2px solid transparent;color:#4A3060}
+.style-a .r-imprimer{background:#E8F5E9;border-color:#BFE3C3}
+.style-a .r-livres{background:#EDE5FF;border-color:#D3C4F5}
+.style-a .r-avis{background:#FFF3C4;border-color:#F2DB85}
+.style-a .r-cadeau{background:#FDE2EC;border-color:#F4B8CD}
+/* grand titre du site tout en haut */
+.grand-titre{background:var(--surface);padding:22px 0 6px;text-align:center}
+.grand-titre-txt{margin:0;display:inline-flex;align-items:center;gap:.9rem;font-weight:800;font-size:clamp(2.1rem,7vw,4.4rem);line-height:1.05;letter-spacing:-.02em;color:var(--purple-ink)}
+.grand-titre-txt img{width:clamp(56px,9vw,96px);height:auto;border-radius:22%;box-shadow:var(--shadow);flex:none}
+@media (max-width:560px){.grand-titre-txt{flex-direction:column;gap:.5rem}}
+@media (max-width:760px){.raccourcis .wrap{gap:10px}.raccourcis .imprimer-lien{flex:1 1 calc(50% - 5px);font-size:.95rem;padding:.45rem .6rem .45rem .4rem;gap:.4rem}.raccourcis .imprimer-lien img{width:50px;height:50px}}
 /* ─────────── avis des parents : post-it et polaroid ─────────── */
 .liege{--liege:#FBF3E6;--point:#EAD9BF;--rose:#C2577F;--vertp:#4F9A40;background-color:var(--liege);background-image:radial-gradient(var(--point) 1.5px,transparent 1.6px);background-size:26px 26px}
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .liege{--liege:#1E1A24;--point:#2F2838;--rose:#E58AB5;--vertp:#8FD07E}}
@@ -323,22 +330,24 @@ a.livre-bouton:hover{transform:translateY(-2px)}
 
 
 <!-- ══════════ RACCOURCIS (tout en haut) ══════════ -->
-<nav class="raccourcis" aria-label="Raccourcis">
+<div class="grand-titre">
   <div class="wrap">
-    <a class="imprimer-lien r-imprimer" href="imprimer/" data-t="105">🖨️ Tableaux gratuits à imprimer</a>
-    <a class="imprimer-lien livre-lien r-livres" href="#livres" data-t="106" data-goatcounter-click="bouton-livres-de-moty">📖 Les livres de Moty</a>
-    <a class="imprimer-lien avis-lien r-avis" href="#avis" data-goatcounter-click="bouton-avis-parents">📝 Avis des parents</a>
-    <a class="imprimer-lien cadeau-lien r-cadeau" href="bon-cadeau/" data-goatcounter-click="bouton-bon-cadeau">🎁 Bon cadeau de Noël</a>
+    <p class="grand-titre-txt"><img src="images/icone.jpg" alt="" width="84" height="84"><span>Mon tableau de motivation</span></p>
+  </div>
+</div>
+<nav class="raccourcis style-a" aria-label="Raccourcis">
+  <div class="wrap">
+    <a class="imprimer-lien r-imprimer" href="imprimer/"><img src="images/raccourci-imprimer.png" alt="" width="64" height="64"><span data-t="105">Tableaux gratuits à imprimer</span></a>
+    <a class="imprimer-lien livre-lien r-livres" href="#livres" data-goatcounter-click="bouton-livres-de-moty"><img src="images/raccourci-livres.png" alt="" width="64" height="64"><span data-t="106">Les livres de Moty</span></a>
+    <a class="imprimer-lien avis-lien r-avis" href="#avis" data-goatcounter-click="bouton-avis-parents"><img src="images/raccourci-avis.png" alt="" width="64" height="64"><span>Avis des parents</span></a>
+    <a class="imprimer-lien cadeau-lien r-cadeau" href="bon-cadeau/" data-goatcounter-click="bouton-bon-cadeau"><img src="images/raccourci-cadeau.png" alt="" width="64" height="64"><span>Bon cadeau de Noël</span></a>
   </div>
 </nav>
 
 <!-- ══════════ ENTÊTE ══════════ -->
 <header class="hero">
   <div class="wrap">
-    <div class="badge" style="margin-top:.2rem">
-      <img src="images/icone.jpg" alt="">
-      <span>Mon Tableau de Motivation</span>
-    </div>
+    
     <img class="perso" src="images/perso.jpg" alt="La mascotte Moty, un petit monstre vert, tient dans une main le téléphone avec l'application et dans l'autre le tableau de motivation imprimé, rempli de cartes et d'étoiles.">
     <h1 data-t="1">Il fait tout seul.<br>Et il en est fier.</h1>
     <p class="lede" data-t="2">Un tableau de motivation pour les enfants de 3 à 10&nbsp;ans. Il gagne en autonomie et en confiance, et vous n'avez plus besoin de répéter. Missions, étoiles et récompenses, sur votre téléphone et sur le sien.</p>
@@ -751,8 +760,11 @@ a.livre-bouton:hover{transform:translateY(-2px)}
     }
     var imp = document.querySelector('a.imprimer-lien:not(.livre-lien)');
     if (imp) imp.href = (code === 'fr') ? 'imprimer/' : 'printables/';
+    var gt = document.querySelector('.grand-titre-txt span');
+    if (gt) gt.textContent = (code === 'fr') ? 'Mon tableau de motivation' : (code === 'en' ? 'My Motivation Board' : gt.textContent);
     var cad = document.querySelector('a.cadeau-lien');
-    if (cad) { cad.href = (code === 'fr') ? 'bon-cadeau/' : 'gift-voucher/'; cad.textContent = (code === 'fr') ? '🎁 Bon cadeau de Noël' : '🎁 Christmas gift voucher'; }
+    if (cad) { cad.href = (code === 'fr') ? 'bon-cadeau/' : 'gift-voucher/'; cad.querySelector('span').textContent = (code === 'fr') ? 'Bon cadeau de Noël' : 'Christmas gift voucher'; }
+    [].forEach.call(document.querySelectorAll('.raccourcis span'), function (sp) { sp.textContent = sp.textContent.replace(/^[^\p{L}]+/u, ''); });
     if (select.value !== code) select.value = code;
     try { localStorage.setItem('tdm_langue', code); } catch (e) {}
   }
