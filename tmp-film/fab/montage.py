@@ -89,7 +89,7 @@ def app_screen(f, w):
         else: f2=f
         im=Image.open(SCR+f2).convert('RGB')
         if im.width/im.height>0.6: im=im.crop((370,120,1680,2732))   # iPad
-        else: im=im.crop((0,int(im.height*0.055),im.width,im.height))  # iPhone: no status bar
+        elif not f2.startswith('missions-'): im=im.crop((0,int(im.height*0.055),im.width,im.height))  # iPhone: no status bar
         h=int(w*im.height/im.width); APPC[k]=im.resize((w,h),Image.LANCZOS)
     return APPC[k]
 def ease(x): x=max(0,min(1,x)); return 1-(1-x)**3
