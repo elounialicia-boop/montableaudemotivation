@@ -1,0 +1,240 @@
+<!doctype html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Parents séparés, garde alternée : un seul tableau de motivation pour deux maisons</title>
+<meta name="description" content="Garde alternée ou famille recomposée : avec l&#x27;appli Motyvation, les deux parents tiennent le même tableau de missions et de récompenses, chacun sur son téléphone. Les étoiles de l&#x27;enfant le suivent d&#x27;une maison à l&#x27;autre.">
+<link rel="canonical" href="https://elounialicia-boop.github.io/montableaudemotivation/parents-separes/">
+<link rel="alternate" hreflang="fr" href="https://elounialicia-boop.github.io/montableaudemotivation/parents-separes/">
+<link rel="alternate" hreflang="en" href="https://elounialicia-boop.github.io/montableaudemotivation/separated-parents/">
+<meta property="og:type" content="article">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Chez papa, chez maman : un seul tableau">
+<meta property="og:description" content="Garde alternée ou famille recomposée : avec l&#x27;appli Motyvation, les deux parents tiennent le même tableau de missions et de récompenses, chacun sur son téléphone. Les étoiles de l&#x27;enfant le suivent d&#x27;une maison à l&#x27;autre.">
+<meta property="og:url" content="https://elounialicia-boop.github.io/montableaudemotivation/parents-separes/">
+<meta property="og:image" content="https://elounialicia-boop.github.io/montableaudemotivation/images/perso.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="../images/icone.jpg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;800&family=Lora:ital,wght@0,400;0,500;1,400&display=swap">
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Le deuxième parent doit-il payer aussi ?", "acceptedAnswer": {"@type": "Answer", "text": "Non. Un seul abonnement couvre toute la famille. Le deuxième parent rejoint avec un code et n'a rien à payer."}}, {"@type": "Question", "name": "Comment inviter l'autre parent ?", "acceptedAnswer": {"@type": "Answer", "text": "Dans l'espace parent, touchez « Mes codes », puis « Deuxième parent » et « Inviter ». Un code s'affiche. L'autre parent le saisit au même endroit, via « J'ai reçu un code ». Le code ne sert qu'une fois et expire au bout de 7 jours : vous pouvez en générer un nouveau à tout moment."}}, {"@type": "Question", "name": "Chaque parent a-t-il son propre code d'accès ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Les deux parents partagent les mêmes enfants et les mêmes réglages, mais chacun choisit son propre code parent sur son téléphone."}}, {"@type": "Question", "name": "Et si l'autre parent avait déjà créé des fiches dans l'appli ?", "acceptedAnswer": {"@type": "Answer", "text": "En rejoignant la famille, son téléphone affichera les enfants du foyer à la place des siens. Rien n'est effacé, mais ses anciennes fiches ne seront plus visibles sur ce téléphone. L'appli prévient avant de continuer."}}, {"@type": "Question", "name": "Peut-on arrêter le partage ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui, à tout moment. Le premier parent peut retirer l'autre parent, et l'autre parent peut quitter la famille. Les données des enfants restent intactes."}}, {"@type": "Question", "name": "Nous sommes une famille recomposée avec des enfants de plusieurs âges. Ça marche ?", "acceptedAnswer": {"@type": "Answer", "text": "Oui. Vous pouvez ajouter plusieurs enfants, chacun avec sa tranche d'âge (3-7 ans ou 7-10 ans), ses missions et ses récompenses. Un enfant de 4 ans et un de 9 ans n'ont pas du tout le même écran."}}]}</script>
+<style>
+:root{
+  --ground:#FFF6ED; --surface:#FFFFFF; --lavande:#EDE5FF; --menthe:#E8F5E9;
+  --ink:#4A3060; --muted:#6F5C82; --line:#E8DDF0;
+  --purple:#9B59B6; --purple-ink:#7B3E96; --accent:#E05FA0; --vert-texte:#2F7D4F;
+  --shadow:0 1px 2px rgba(74,48,96,.07),0 10px 26px rgba(74,48,96,.09);
+  --radius:20px;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --ground:#17131F; --surface:#221B2E; --lavande:#272033; --menthe:#222E28;
+    --ink:#EDE6F3; --muted:#A093AE; --line:#372C47;
+    --purple:#B79BD6; --purple-ink:#C9B4E4; --accent:#E58AB5; --vert-texte:#7FC79B;
+    --shadow:0 1px 2px rgba(0,0,0,.45),0 10px 28px rgba(0,0,0,.38);
+  }
+}
+:root[data-theme="dark"]{
+  --ground:#17131F; --surface:#221B2E; --lavande:#272033; --menthe:#222E28;
+  --ink:#EDE6F3; --muted:#A093AE; --line:#372C47;
+  --purple:#B79BD6; --purple-ink:#C9B4E4; --accent:#E58AB5; --vert-texte:#7FC79B;
+  --shadow:0 1px 2px rgba(0,0,0,.45),0 10px 28px rgba(0,0,0,.38);
+}
+*{box-sizing:border-box}
+body{background:var(--ground);color:var(--ink);font-family:"Outfit",system-ui,-apple-system,"Segoe UI",sans-serif;font-size:17px;line-height:1.6;margin:0;-webkit-font-smoothing:antialiased}
+.wrap{max-width:1000px;margin:0 auto;padding:0 16px}
+h1,h2,h3{margin:0;text-wrap:balance}
+h1{font-weight:800;font-size:clamp(2rem,6vw,3.2rem);line-height:1.08;letter-spacing:-.02em}
+h2{font-weight:800;font-size:clamp(1.5rem,4vw,2.1rem);line-height:1.15}
+h3{font-weight:600;font-size:1.15rem;line-height:1.3}
+p{margin:0 0 1em}
+a{color:var(--purple-ink)}
+:focus-visible{outline:3px solid var(--purple);outline-offset:3px;border-radius:8px}
+.lede{font-family:"Lora",Georgia,serif;font-size:clamp(1.05rem,2.4vw,1.25rem);color:var(--muted);max-width:40ch;margin:1rem auto 0}
+.eyebrow{font-size:.76rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;color:var(--purple-ink);margin:0 0 .7rem}
+header{background:var(--surface);text-align:center;padding:36px 0 44px}
+.badge{display:inline-flex;align-items:center;gap:.55rem;background:var(--ground);border:1px solid var(--line);border-radius:999px;padding:.35rem .95rem .35rem .4rem;margin-bottom:1.2rem;text-decoration:none;color:var(--ink)}
+.badge img{width:34px;height:34px;border-radius:9px;display:block}
+.badge span{font-weight:600}
+.free{display:inline-block;background:var(--accent);color:#fff;font-weight:800;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:.45rem 1.6rem;font-size:clamp(1.3rem,4vw,1.7rem);margin-bottom:1.1rem;box-shadow:var(--shadow)}
+section{padding:clamp(40px,6vw,70px) 0}
+.kits{display:grid;gap:22px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+.kit{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;display:flex;flex-direction:column}
+.kit img{width:100%;height:auto;aspect-ratio:2/3;object-fit:cover;display:block;background:#FFF6ED}
+.kit .body{padding:18px 20px 22px;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.kit p{color:var(--muted);margin:0}
+.age{font-size:.85rem;font-weight:600;color:var(--vert-texte)}
+.btn{margin-top:auto;display:block;text-align:center;background:var(--purple);color:#fff;text-decoration:none;font-weight:600;border-radius:14px;padding:.8rem 1rem}
+.btn:hover{background:var(--purple-ink)}
+.a3{text-align:center;color:var(--purple-ink);font-weight:600;font-size:.92rem;text-decoration:underline;text-underline-offset:3px}
+.routine-titre{font-size:1.35rem;margin:2.2rem 0 1rem;text-align:center}
+.center-block{margin-left:auto;margin-right:auto;text-align:center}
+.note-routine{max-width:60ch;margin:2rem auto 0;text-align:center;color:var(--muted)}
+.menthe{background:var(--menthe)}
+ol.steps{max-width:640px;margin:1.4rem auto 0;padding:0;list-style:none;counter-reset:s}
+ol.steps li{counter-increment:s;display:flex;gap:.9rem;align-items:flex-start;margin-bottom:.9rem}
+ol.steps li::before{content:counter(s);flex:none;width:2rem;height:2rem;border-radius:50%;background:var(--surface);border:1px solid var(--line);display:grid;place-items:center;font-weight:800;color:var(--purple-ink)}
+.center{text-align:center}
+.stores{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:1.3rem}
+.store{background:var(--ink);color:var(--ground);text-decoration:none;border-radius:14px;padding:.65rem 1.3rem;line-height:1.2;text-align:left;min-width:170px}
+.store small{display:block;font-size:.75rem;opacity:.8}
+.store b{font-size:1.1rem}
+footer{text-align:center;color:var(--muted);font-size:.9rem;padding:30px 0 40px}
+.lang{position:absolute;top:14px;right:16px;font-size:.9rem;font-weight:600;color:var(--purple-ink);text-decoration:none;background:var(--ground);border:1px solid var(--line);border-radius:999px;padding:.3rem .8rem}
+header{position:relative}
+.lavande{background:var(--lavande)}
+.duo{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(250px,1fr));margin:1.8rem 0 0;text-align:left}
+.duo article{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);padding:20px 22px}
+.duo .ico{font-size:1.8rem;line-height:1;display:block;margin-bottom:.6rem}
+.duo h3{margin-bottom:.45rem}
+.duo p{color:var(--muted);margin:0}
+.bientot{display:inline-block;vertical-align:middle;margin-left:.35rem;background:var(--accent);color:#fff;font-size:.7rem;font-weight:700;letter-spacing:.06em;text-transform:uppercase;border-radius:999px;padding:.15rem .55rem}
+.note{color:var(--muted);font-size:.95rem;max-width:56ch;margin:1.4rem auto 0}
+.seul{margin:2.4rem auto 0;max-width:46ch}
+@media (max-width:480px){.lang{position:static;display:inline-block;margin-bottom:1rem}}
+.lavande{background:var(--lavande)}
+.livres{display:grid;grid-template-columns:repeat(2,1fr);gap:22px;margin-top:1.8rem;max-width:780px;margin-left:auto;margin-right:auto}
+@media (max-width:640px){.livres{grid-template-columns:1fr}}
+.livre{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.1rem 1.4rem;box-shadow:var(--shadow);display:flex;flex-direction:column;text-align:center}
+.livre img{width:100%;max-width:280px;aspect-ratio:1;height:auto;margin:0 auto;display:block;border-radius:14px}
+.livre .tome{font-size:.76rem;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:var(--purple-ink);margin:1rem 0 .3rem}
+.livre h3{font-weight:800;margin-bottom:.4rem}
+.livre p.resume{font-family:"Lora",Georgia,serif;font-size:.95rem;color:var(--muted);margin:0;flex:1}
+.livre .btn{align-self:center;margin-top:1rem;border-radius:999px;padding:.65rem 1.4rem;background:var(--purple-ink)}
+
+.cta{display:inline-block;margin-top:1.4rem;background:var(--purple);color:#fff;text-decoration:none;font-weight:600;border-radius:999px;padding:.8rem 1.6rem}
+.cta:hover{background:var(--purple-ink)}
+.article{max-width:68ch;margin:0 auto}
+.article h2{margin:2.4rem 0 .8rem}
+.article h2:first-child{margin-top:0}
+.article ul,.article ol{padding-left:1.3rem;margin:0 0 1em}
+.article li{margin-bottom:.35rem}
+.astuce{background:var(--surface);border:1px solid var(--line);border-left:5px solid var(--purple);border-radius:14px;padding:14px 18px;margin:1.2rem 0}
+.astuce p{margin:0}
+.faq{max-width:68ch;margin:1.4rem auto 0}
+.faq details{background:var(--surface);border:1px solid var(--line);border-radius:14px;padding:12px 18px;margin-bottom:10px}
+.faq summary{font-weight:600;cursor:pointer}
+.faq details p{margin:.6rem 0 0;color:var(--muted)}
+.guides{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:1.2rem}
+.guides a{background:var(--surface);border:1px solid var(--line);border-radius:999px;padding:.5rem 1rem;text-decoration:none;font-weight:600}
+.epingles{display:grid;gap:18px;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));max-width:900px;margin:1.6rem auto 0}
+.epingles .kit img{aspect-ratio:2/3}
+.epingles .body{padding:12px}
+.livres.un{grid-template-columns:1fr;max-width:380px}
+
+.cmp{width:100%;border-collapse:separate;border-spacing:0;background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);box-shadow:var(--shadow);overflow:hidden;font-size:.97rem}
+.cmp th,.cmp td{padding:12px 14px;text-align:left;vertical-align:top;border-bottom:1px solid var(--line)}
+.cmp tr:last-child th,.cmp tr:last-child td{border-bottom:0}
+.cmp thead th{background:var(--lavande);font-weight:800}
+.cmp tbody th{font-weight:600;color:var(--muted);width:28%}
+.cmp td.moty{background:var(--menthe)}
+.tablewrap{overflow-x:auto;margin:1.4rem 0}
+.source{font-size:.88rem;color:var(--muted)}
+.marques{font-size:.85rem;color:var(--muted);max-width:68ch;margin:1.2rem auto 0;text-align:center}
+.ecrans{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;margin:1.6rem 0 0}
+.ecrans figure{margin:0;width:min(200px,42vw);text-align:center}
+.ecrans img{width:100%;height:auto;border-radius:18px;box-shadow:var(--shadow);display:block}
+.ecrans figcaption{font-size:.85rem;color:var(--muted);margin-top:.5rem}
+.hero-moty{width:120px;height:auto;display:block;margin:0 auto 1rem}
+</style>
+</head>
+<body>
+<header>
+  <div class="wrap">
+    <a class="lang" href="../separated-parents/" hreflang="en" lang="en">🇬🇧 English version</a>
+    <a class="badge" href="../"><img src="../images/icone.jpg" alt=""><span>Mon tableau de motivation</span></a>
+    <img class="hero-moty" src="../images/moty-salut.png" alt="" width="120" height="120">
+    <h1>Chez papa, chez maman :<br>un seul tableau</h1>
+    <p class="lede">Quand votre enfant vit entre deux maisons, ses missions, ses étoiles et ses récompenses peuvent le suivre. Avec l'appli Motyvation, les deux parents tiennent le même tableau, chacun depuis son téléphone.</p>
+  </div>
+</header>
+
+<section class="menthe">
+  <div class="wrap article">
+    <h2>Deux maisons, deux tableaux… et un enfant qui recommence à zéro</h2>
+    <p>En garde alternée, le tableau de motivation accroché au frigo reste souvent dans une seule maison. Chez l'autre parent, les règles ne sont pas tout à fait les mêmes, les autocollants n'existent pas, et la série de l'enfant s'arrête net le dimanche soir.</p>
+    <p>Pour un enfant, c'est difficile à comprendre : ce qu'il a réussi chez l'un ne compte pas chez l'autre. Et pour les parents, il faut se raconter la semaine, souvent par messages, pas toujours au bon moment.</p>
+    <p>Un tableau partagé change ça : <b>les mêmes missions, les mêmes étoiles, le même objectif</b>, que l'enfant soit chez papa ou chez maman.</p>
+  </div>
+</section>
+
+<section>
+  <div class="wrap center">
+    <p class="eyebrow">Dans l'appli Motyvation</p>
+    <h2>Comment ça marche</h2>
+    <div class="duo">
+      <article><span class="ico">🔑</span><h3>Un code pour l'autre parent</h3><p>Dans l'espace parent : « Mes codes », puis « Deuxième parent », puis « Inviter ». Un code s'affiche. Il ne sert qu'une fois et expire au bout de 7 jours.</p></article>
+      <article><span class="ico">👨‍👩‍👧</span><h3>Les mêmes enfants, les mêmes droits</h3><p>L'autre parent voit les mêmes enfants et peut tout gérer : missions, récompenses, réglages. Chacun garde son propre code parent sur son téléphone.</p></article>
+      <article><span class="ico">⭐</span><h3>Les étoiles suivent l'enfant</h3><p>Ce que l'enfant gagne chez l'un se retrouve chez l'autre. Les modifications d'un parent sont visibles par l'autre, sans rien recopier.</p></article>
+      <article><span class="ico">🔔</span><h3>Chacun est prévenu</h3><p>Chaque parent choisit ses notifications : une mission validée, une récompense atteinte, ou une récompense que l'autre parent vient de valider.</p></article>
+      <article><span class="ico">💬</span><h3>Un mot depuis l'autre maison</h3><p>Le parent chez qui l'enfant n'est pas ce soir peut lui laisser un message écrit ou vocal. Il le trouve dans son tableau.</p></article>
+      <article><span class="ico">💶</span><h3>Sans payer deux fois</h3><p>Un seul abonnement couvre toute la famille. Le deuxième parent n'a rien à payer.</p></article>
+    </div>
+    <div class="ecrans">
+      <figure><img src="../images/s01.jpg?v=2" alt="Le tableau d'un enfant de 3 à 7 ans dans l'appli Motyvation" width="600" height="1106" loading="lazy"><figcaption>Le tableau de l'enfant</figcaption></figure>
+      <figure><img src="../images/s08.jpg" alt="L'écran pour laisser un message écrit ou vocal à l'enfant" width="300" height="553" loading="lazy"><figcaption>Un mot écrit ou vocal</figcaption></figure>
+      <figure><img src="../images/s03.jpg" alt="L'espace parents de l'appli Motyvation, protégé par un code" width="300" height="553" loading="lazy"><figcaption>L'espace parents</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="menthe">
+  <div class="wrap article">
+    <h2>La mise en place, en 5 minutes</h2>
+    <ol>
+      <li>Le premier parent installe Motyvation et crée la fiche de l'enfant (prénom, avatar, 3-7 ans ou 7-10 ans).</li>
+      <li>Il va dans l'espace parent : « Mes codes », « Deuxième parent », « Inviter », et envoie le code à l'autre parent.</li>
+      <li>L'autre parent installe l'appli sur son téléphone, va au même endroit et touche « J'ai reçu un code ». Les enfants apparaissent chez lui.</li>
+      <li>Vous choisissez ensemble 3 à 5 missions et 2 ou 3 récompenses.</li>
+      <li>Si l'enfant a sa propre tablette, vous pouvez la relier à son tableau. Elle n'affichera que son tableau, et elle peut partir avec lui d'une maison à l'autre.</li>
+    </ol>
+
+    <h2>Quelques conseils pour deux maisons</h2>
+    <ul>
+      <li><b>Les mêmes missions des deux côtés.</b> Peu de missions, mais les mêmes : se brosser les dents, préparer son sac, mettre la table.</li>
+      <li><b>Des récompenses décidées à deux.</b> Une récompense gagnée chez l'un peut être donnée chez l'autre. L'important, c'est que l'enfant sache à l'avance ce qu'il peut gagner.</li>
+      <li><b>Le tableau n'est pas une compétition.</b> Le but n'est pas de savoir chez qui il gagne le plus d'étoiles, mais qu'il ait des repères stables.</li>
+      <li><b>Félicitez ce qui s'est passé chez l'autre.</b> « J'ai vu que tu as rangé ta chambre chez maman, bravo ! » : votre enfant entend que ses deux maisons parlent la même langue.</li>
+    </ul>
+    <div class="astuce"><p>💡 Le tableau ne remplace pas une discussion entre adultes. Il évite seulement que votre enfant serve de messager pour ses propres progrès.</p></div>
+  </div>
+</section>
+
+<section class="lavande">
+  <div class="wrap">
+    <p class="eyebrow center">Vos questions</p>
+    <h2 class="center">Questions fréquentes</h2>
+    <div class="faq">
+      <details><summary>Le deuxième parent doit-il payer aussi ?</summary><p>Non. Un seul abonnement couvre toute la famille. Le deuxième parent rejoint avec un code et n&#x27;a rien à payer.</p></details>
+      <details><summary>Comment inviter l&#x27;autre parent ?</summary><p>Dans l&#x27;espace parent, touchez « Mes codes », puis « Deuxième parent » et « Inviter ». Un code s&#x27;affiche. L&#x27;autre parent le saisit au même endroit, via « J&#x27;ai reçu un code ». Le code ne sert qu&#x27;une fois et expire au bout de 7 jours : vous pouvez en générer un nouveau à tout moment.</p></details>
+      <details><summary>Chaque parent a-t-il son propre code d&#x27;accès ?</summary><p>Oui. Les deux parents partagent les mêmes enfants et les mêmes réglages, mais chacun choisit son propre code parent sur son téléphone.</p></details>
+      <details><summary>Et si l&#x27;autre parent avait déjà créé des fiches dans l&#x27;appli ?</summary><p>En rejoignant la famille, son téléphone affichera les enfants du foyer à la place des siens. Rien n&#x27;est effacé, mais ses anciennes fiches ne seront plus visibles sur ce téléphone. L&#x27;appli prévient avant de continuer.</p></details>
+      <details><summary>Peut-on arrêter le partage ?</summary><p>Oui, à tout moment. Le premier parent peut retirer l&#x27;autre parent, et l&#x27;autre parent peut quitter la famille. Les données des enfants restent intactes.</p></details>
+      <details><summary>Nous sommes une famille recomposée avec des enfants de plusieurs âges. Ça marche ?</summary><p>Oui. Vous pouvez ajouter plusieurs enfants, chacun avec sa tranche d&#x27;âge (3-7 ans ou 7-10 ans), ses missions et ses récompenses. Un enfant de 4 ans et un de 9 ans n&#x27;ont pas du tout le même écran.</p></details>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap center">
+    <p class="eyebrow">Essai gratuit, sans engagement</p>
+    <h2>Téléchargez l'appli Motyvation</h2>
+    <div class="stores">
+      <a class="store" href="https://apps.apple.com/fr/app/id6776383630" data-goatcounter-click="appstore-parents-separes"><small>iPhone et iPad</small><b>App Store</b></a>
+      <a class="store" href="https://play.google.com/store/apps/details?id=com.tdmotivation.app&amp;hl=fr" data-goatcounter-click="googleplay-parents-separes"><small>Android</small><b>Google Play</b></a>
+    </div>
+    <p style="margin-top:2.4rem"><b>À lire aussi</b></p>
+    <div class="guides"><a href="../parents-separes/">🏡 Parents séparés</a> <a href="../alternative-joon/">⚖️ Joon ou Motyvation ?</a> <a href="../remplacer-ourhome-choremonster/">🔄 Remplacer OurHome</a> <a href="../imprimer/">🖨️ Tableaux gratuits à imprimer</a></div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <p><a href="../">Mon tableau de motivation</a> · <a href="mailto:montableaudemotivation@gmail.com">✉️ montableaudemotivation@gmail.com</a></p>
+  </div>
+</footer>
+<script data-goatcounter="https://montableaudemotivation9986.goatcounter.com/count" async src="https://gc.zgo.at/count.js"></script>
+</body>
+</html>
