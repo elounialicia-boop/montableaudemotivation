@@ -305,8 +305,9 @@ for si,s in enumerate(shots):
             if logo is None:
                 logo=Image.new('RGBA',(900,420),(0,0,0,0)); d=ImageDraw.Draw(logo)
                 f1=ImageFont.truetype(FONT,104); f2=ImageFont.truetype(FONT,60)
-                for i,ln in enumerate(['Mon tableau','de motivation']):
-                    tw=f1.getlength(ln); d.text(((900-tw)/2,6+i*118),ln,font=f1,fill=(*GREEN,255),stroke_width=8,stroke_fill=(255,255,255,255))
+                f1b=ImageFont.truetype(FONT,128); f3=ImageFont.truetype(FONT,62)
+                for ln,fn,y in [('Motyvation',f1b,0),('de Mon tableau de motivation',f3,162)]:
+                    tw=fn.getlength(ln); d.text(((900-tw)/2,y),ln,font=fn,fill=(*GREEN,255),stroke_width=8,stroke_fill=(255,255,255,255))
                 l2='App Store  ·  Google Play'; d.rounded_rectangle((50,282,850,402),radius=60,fill=(*ORANGE,255))
                 d.text(((900-f2.getlength(l2))/2,304),l2,font=f2,fill=(255,255,255))
                 caption_cache['logo']=logo
