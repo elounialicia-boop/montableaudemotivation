@@ -98,9 +98,16 @@ header{position:relative}
 .langs{display:flex;flex-wrap:wrap;gap:.4rem .9rem;justify-content:center;font-size:.92rem;margin:.6rem 0 0}
 html[dir=rtl] .store{text-align:right}
 html[dir=rtl] .lang{right:auto;left:16px}
+.langues-top{background:#3B2A5C;padding:.55rem 12px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.4rem .45rem;position:relative;z-index:5}
+.langues-top .globe{font-size:1.1rem;line-height:1;margin-right:.1rem}
+.langues-top a,.langues-top button,.langues-top span.on{font:inherit;font-size:.9rem;font-weight:700;line-height:1.2;color:#fff;text-decoration:none;background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.35);border-radius:999px;padding:.32rem .8rem;cursor:pointer;white-space:nowrap}
+.langues-top a:hover,.langues-top button:hover{background:rgba(255,255,255,.28)}
+.langues-top span.on,.langues-top button[aria-pressed=true]{background:#fff;color:#3B2A5C;border-color:#fff}
+@media (max-width:480px){.langues-top{gap:.35rem .3rem;padding:.5rem 6px}.langues-top a,.langues-top button,.langues-top span.on{font-size:.82rem;padding:.28rem .6rem}}
 </style>
 </head>
 <body>
+<nav class="langues-top" aria-label="Language / Langue"><span class="globe" aria-hidden="true">🌍</span><a href="../imprimer/" hreflang="fr" lang="fr">Français</a><a href="../printables/" hreflang="en" lang="en">English</a><a href="../es/" hreflang="es" lang="es">Español</a><span class="on" lang="de" aria-current="page">Deutsch</span><a href="../nl/" hreflang="nl" lang="nl">Nederlands</a><a href="../pt/" hreflang="pt" lang="pt">Português</a><a href="../ar/" hreflang="ar" lang="ar">العربية</a></nav>
 <header>
   <div class="wrap">
     <a class="badge" href="../?lang=de"><img src="../images/icone.jpg" alt=""><span>Meine Motivationstafel</span></a>
@@ -108,7 +115,6 @@ html[dir=rtl] .lang{right:auto;left:16px}
     <h1>Motivationstafeln zum Ausdrucken</h1>
     <p class="lede">Drei Motivationstafeln, sechs Routinetafeln für morgens und abends und zwei Gefühlstafeln, fertig zum Ausdrucken mit allen Karten, damit Ihr Kind (3 bis 10 Jahre) Dinge selbstständig erledigt.</p>
     <p><a class="a3" href="#routines">☀️🌙 Die Routinen</a> · <a class="a3" href="#emotions">💛 Die Gefühle</a></p>
-    <p class="langs">🌍 <a href="../imprimer/" hreflang="fr" lang="fr">Français</a> · <a href="../printables/" hreflang="en" lang="en">English</a> · <a href="../es/" hreflang="es" lang="es">Español</a> · <a href="../nl/" hreflang="nl" lang="nl">Nederlands</a> · <a href="../pt/" hreflang="pt" lang="pt">Português</a> · <a href="../ar/" hreflang="ar" lang="ar">العربية</a></p>
   </div>
 </header>
 
