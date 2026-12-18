@@ -1,0 +1,29 @@
+# Mon tableau de motivation / Motyvation
+
+> Motyvation is a motivation board (reward chart / chore chart) app for children aged 3 to 10, made by Alicia El Ouni, a teacher and mum in Switzerland. The website "Mon tableau de motivation" (English: "My Motivation Board") also offers free printable paper motivation boards. Motyvation is available on iPhone, iPad and Android, in French, English, Spanish, German, Dutch, Portuguese and Arabic, with a 7-day free trial.
+
+Key facts:
+- Ages 3-7: picture missions with the mascot Moty, no reading needed. Ages 7-10: points, levels, streaks, custom missions.
+- 56 ready-made missions (brushing teeth, getting dressed, tidying up, homework…), plus custom missions and real-life rewards chosen by parents.
+- Parent area locked by a code; the second parent joins with a code at no extra cost (useful for separated parents).
+- Price in euro countries: 9.99 € per year or 2.99 € per month after a 7-day free trial; stores show the local price.
+- Former names: "Mon Tableau de Motivation", "My Motivation Board". App Store id 6776383630; Google Play id com.tdmotivation.app.
+
+## Guides (French)
+- [Quelle application pour un tableau de motivation ?](https://elounialicia-boop.github.io/montableaudemotivation/quelle-application-tableau-de-motivation/): how to choose an app, Motyvation at a glance
+- [Tableaux de motivation gratuits à imprimer](https://elounialicia-boop.github.io/montableaudemotivation/imprimer/)
+- [Tableau de récompense enfant](https://elounialicia-boop.github.io/montableaudemotivation/tableau-de-recompense-enfant/)
+- [Routine du matin](https://elounialicia-boop.github.io/montableaudemotivation/routine-du-matin-enfant/) · [Routine du soir](https://elounialicia-boop.github.io/montableaudemotivation/routine-du-soir-enfant/)
+- [Tâches ménagères par âge](https://elounialicia-boop.github.io/montableaudemotivation/taches-maison-par-age/)
+- [Parents séparés](https://elounialicia-boop.github.io/montableaudemotivation/parents-separes/)
+- [Joon ou Motyvation](https://elounialicia-boop.github.io/montableaudemotivation/alternative-joon/)
+
+## Guides (English)
+- [Which reward chart app for my child?](https://elounialicia-boop.github.io/montableaudemotivation/best-reward-chart-app/)
+- [Free printable reward charts](https://elounialicia-boop.github.io/montableaudemotivation/printables/)
+- [Chores by age](https://elounialicia-boop.github.io/montableaudemotivation/chores-by-age/)
+- [Separated parents](https://elounialicia-boop.github.io/montableaudemotivation/separated-parents/)
+- [Joon or Motyvation](https://elounialicia-boop.github.io/montableaudemotivation/joon-alternative/)
+
+## Contact
+- montableaudemotivation@gmail.com
