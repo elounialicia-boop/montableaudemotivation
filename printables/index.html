@@ -93,18 +93,23 @@ header{position:relative}
 .note{color:var(--muted);font-size:.95rem;max-width:56ch;margin:1.4rem auto 0}
 .seul{margin:2.4rem auto 0;max-width:46ch}
 @media (max-width:480px){.lang{position:static;display:inline-block;margin-bottom:1rem}}
+.langues-top{background:#3B2A5C;padding:.55rem 12px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.4rem .45rem;position:relative;z-index:5}
+.langues-top .globe{font-size:1.1rem;line-height:1;margin-right:.1rem}
+.langues-top a,.langues-top button,.langues-top span.on{font:inherit;font-size:.9rem;font-weight:700;line-height:1.2;color:#fff;text-decoration:none;background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.35);border-radius:999px;padding:.32rem .8rem;cursor:pointer;white-space:nowrap}
+.langues-top a:hover,.langues-top button:hover{background:rgba(255,255,255,.28)}
+.langues-top span.on,.langues-top button[aria-pressed=true]{background:#fff;color:#3B2A5C;border-color:#fff}
+@media (max-width:480px){.langues-top{gap:.35rem .3rem;padding:.5rem 6px}.langues-top a,.langues-top button,.langues-top span.on{font-size:.82rem;padding:.28rem .6rem}}
 </style>
 </head>
 <body>
+<nav class="langues-top" aria-label="Language / Langue"><span class="globe" aria-hidden="true">🌍</span><a href="../imprimer/" hreflang="fr" lang="fr">Français</a><span class="on" lang="en" aria-current="page">English</span><a href="../es/" hreflang="es" lang="es">Español</a><a href="../de/" hreflang="de" lang="de">Deutsch</a><a href="../nl/" hreflang="nl" lang="nl">Nederlands</a><a href="../pt/" hreflang="pt" lang="pt">Português</a><a href="../ar/" hreflang="ar" lang="ar">العربية</a></nav>
 <header>
   <div class="wrap">
-    <a class="lang" href="../imprimer/" hreflang="fr" lang="fr">🇫🇷 Version française</a>
     <a class="badge" href="../"><img src="../images/icone.jpg" alt=""><span>My Motivation Board</span></a>
     <div><span class="free">Free</span></div>
     <h1>Printable motivation boards</h1>
     <p class="lede">Three motivation boards and six morning and bedtime routine charts, ready to print with their cards, to help your child aged 3 to 10 do things on their own.</p>
     <p><a class="a3" href="#routines">☀️🌙 See the new routine charts</a> · <a class="a3" href="#feelings">💛 The feelings chart</a> · <a class="a3" href="../gift-voucher/">🎁 Christmas gift voucher</a></p>
-    <p class="langs" style="display:flex;flex-wrap:wrap;gap:.4rem .9rem;justify-content:center;font-size:.92rem;margin:.6rem 0 0">🌍 <a href="../imprimer/" hreflang="fr" lang="fr">Français</a> · <a href="../es/" hreflang="es" lang="es">Español</a> · <a href="../de/" hreflang="de" lang="de">Deutsch</a> · <a href="../nl/" hreflang="nl" lang="nl">Nederlands</a> · <a href="../pt/" hreflang="pt" lang="pt">Português</a> · <a href="../ar/" hreflang="ar" lang="ar">العربية</a></p>
   </div>
 </header>
 

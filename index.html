@@ -314,6 +314,12 @@ a.livre-bouton:hover{transform:translateY(-2px)}
 .livre-bouton.bientot{background:var(--ground);color:var(--muted);border:2px dashed var(--line);cursor:default}
 
 @media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+.langues-top{background:#3B2A5C;padding:.55rem 12px;display:flex;flex-wrap:wrap;justify-content:center;align-items:center;gap:.4rem .45rem;position:relative;z-index:5}
+.langues-top .globe{font-size:1.1rem;line-height:1;margin-right:.1rem}
+.langues-top a,.langues-top button,.langues-top span.on{font:inherit;font-size:.9rem;font-weight:700;line-height:1.2;color:#fff;text-decoration:none;background:rgba(255,255,255,.14);border:1.5px solid rgba(255,255,255,.35);border-radius:999px;padding:.32rem .8rem;cursor:pointer;white-space:nowrap}
+.langues-top a:hover,.langues-top button:hover{background:rgba(255,255,255,.28)}
+.langues-top span.on,.langues-top button[aria-pressed=true]{background:#fff;color:#3B2A5C;border-color:#fff}
+@media (max-width:480px){.langues-top{gap:.35rem .3rem;padding:.5rem 6px}.langues-top a,.langues-top button,.langues-top span.on{font-size:.82rem;padding:.28rem .6rem}}
 </style>
 <style>.appli-nom{margin:1.4rem 0 .2rem;font-weight:600;font-size:1.1rem}.appli-nom b{color:var(--purple-ink,#7B3E96);font-size:1.25em}img{max-width:100%}body{margin:0}[hidden]{display:none!important}</style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://elounialicia-boop.github.io/montableaudemotivation/#site", "name": "Mon tableau de motivation", "alternateName": "My Motivation Board", "url": "https://elounialicia-boop.github.io/montableaudemotivation/", "inLanguage": ["fr", "en"], "publisher": {"@id": "https://elounialicia-boop.github.io/montableaudemotivation/#alicia"}}, {"@type": "Person", "@id": "https://elounialicia-boop.github.io/montableaudemotivation/#alicia", "name": "Alicia El Ouni", "jobTitle": "Enseignante, créatrice de Motyvation", "url": "https://elounialicia-boop.github.io/montableaudemotivation/"}, {"@type": "MobileApplication", "@id": "https://elounialicia-boop.github.io/montableaudemotivation/#app", "name": "Motyvation", "alternateName": ["Mon tableau de motivation", "My Motivation Board", "Motyvation: Kids Chore Chart"], "applicationCategory": "LifestyleApplication", "operatingSystem": "iOS, iPadOS, Android", "inLanguage": ["fr", "en", "es", "de", "nl", "pt", "ar"], "description": "Application de tableau de motivation pour enfants de 3 à 10 ans : missions en images (sans lecture) pour les 3-7 ans, points, niveaux et séries pour les 7-10 ans, vraies récompenses choisies par les parents, deux parents sur le même tableau, tableaux papier gratuits à imprimer. Créée par une enseignante et maman.", "audience": {"@type": "PeopleAudience", "suggestedMinAge": 3, "suggestedMaxAge": 10}, "author": {"@id": "https://elounialicia-boop.github.io/montableaudemotivation/#alicia"}, "url": "https://elounialicia-boop.github.io/montableaudemotivation/", "sameAs": ["https://apps.apple.com/app/id6776383630", "https://play.google.com/store/apps/details?id=com.tdmotivation.app"], "offers": {"@type": "Offer", "price": "9.99", "priceCurrency": "EUR", "description": "Abonnement annuel en euros, essai gratuit de 7 jours. Le prix exact s'affiche dans la monnaie de chaque pays sur le store."}}]}</script>
@@ -322,7 +328,8 @@ a.livre-bouton:hover{transform:translateY(-2px)}
 
 
 <!-- ══════════ LANGUE ══════════ -->
-<div class="barre-langue">
+<nav class="langues-top" aria-label="Language / Langue"><span class="globe" aria-hidden="true">🌍</span><button type="button" data-lang="fr" lang="fr">Français</button><button type="button" data-lang="en" lang="en">English</button><button type="button" data-lang="es" lang="es">Español</button><button type="button" data-lang="de" lang="de">Deutsch</button><button type="button" data-lang="nl" lang="nl">Nederlands</button><button type="button" data-lang="pt" lang="pt">Português</button><button type="button" data-lang="ar" lang="ar">العربية</button></nav>
+<div class="barre-langue" hidden>
   <label>🌍
     <select id="langue" aria-label="Choisir la langue de la page">
       <option value="fr">Français</option>
@@ -862,6 +869,11 @@ a.livre-bouton:hover{transform:translateY(-2px)}
   bouton.addEventListener('click', copier);
 
   select.addEventListener('change', function () { appliquer(select.value); });
+  /* Boutons des 7 langues tout en haut (elle veut les voir tout de suite). */
+  var boutons = document.querySelectorAll('.langues-top button[data-lang]');
+  function marquer(code) { [].forEach.call(boutons, function (b) { b.setAttribute('aria-pressed', b.getAttribute('data-lang') === code ? 'true' : 'false'); }); }
+  [].forEach.call(boutons, function (b) { b.addEventListener('click', function () { appliquer(b.getAttribute('data-lang')); marquer(b.getAttribute('data-lang')); }); });
+  marquer(depart);
   if (depart !== 'fr') { appliquer(depart); }
   else { select.value = 'fr'; liensStores('fr'); }
 })();
